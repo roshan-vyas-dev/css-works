@@ -1,0 +1,12 @@
+.box{
+    min-height: 200px;
+    width: 150px;
+
+    background-color: rgb(210, 225, 238);
+    border: 1px solid black;
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    padding: 10px ;
+}

@@ -1,0 +1,245 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-rows: auto 1fr;
+    height: 100vh;
+    cursor:default;
+}
+
+/* Header Section */
+.header {
+    grid-column: 1 / 3;
+    background-color: #3A6B50;
+    color: white;
+    padding: 25px 10px;
+
+}
+
+.name {
+    display: inline-block;
+    padding-top: 5px;
+    margin-left: 8%;
+}
+
+.name h1 {
+    font-size: 3rem;
+
+}
+
+.name h1:hover {
+    transform: scale(1.05);
+    color: #ffeb3b;
+    cursor: pointer;
+}
+
+.name p {
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+.description {
+    width: 90%;
+    margin-top: 10px;
+    margin-left: 8%;
+
+}
+
+.description p {
+    font-size: 0.9rem;
+    padding-top: 10px;
+    width: 90%;
+    word-spacing: 5px;
+    text-align: justify;
+
+}
+
+/* Sidebar Section */
+.sidebar {
+    background-color: #59A17E;
+    padding: 10px;
+}
+
+.contact {
+    min-height: 20%;
+}
+
+.contact h3 {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.contact p {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+    font-size: 0.9rem;
+    padding: 5px;
+}
+
+.contact p:hover {
+    background-color: #e9f3ff;
+    cursor: pointer;
+}
+
+/* education start */
+
+.Education {
+    min-height: 20%;
+    margin-top: 10px;
+
+}
+
+.Education h2 {
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 10px;
+    font-size: 1.3rem;
+
+}
+
+.Education p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    padding: 5px;
+}
+
+.Education i {
+    margin-bottom: 3px;
+}
+
+.Education p:hover {
+    background-color: #e9f3ff;
+    cursor: pointer;
+}
+
+/* key skills */
+
+.key-skills {
+    min-height: 30%;
+    margin-top: 10px;
+
+
+}
+
+.key-skills h3 {
+    text-align: center;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+
+}
+
+.key-skills li {
+    list-style: none;
+
+    font-size: 0.9rem;
+    padding: 5px;
+
+}
+
+.key-skills i {
+    padding-right: 4px;
+}
+
+.key-skills li:hover {
+    background-color: #e9f3ff;
+    cursor: pointer;
+}
+
+/* start main */
+
+.main {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    padding-left: 40px;
+}
+
+.projects {
+    min-height: 30%;
+}
+
+.projects h3 {
+    color: #0b3d2e;
+    text-align: left;
+    padding: 7px 7px;
+    letter-spacing: 2px;
+
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.project {
+
+    padding: 7px 7px;
+
+}
+
+.project p {
+    word-spacing: 4px;
+}
+
+.project h4 {
+    margin-bottom: 3px;
+    color: #00bcd4;
+}
+
+.certifications {
+    min-height: 20%;
+    margin-top: 20px;
+}
+
+.certifications h3 {
+    color: #0b3d2e;
+    letter-spacing: 2px;
+    padding-bottom: 7px;
+    padding-left: 7px;
+
+}
+
+.certification-list li {
+    list-style-position: inside;
+    color: #111;
+    text-align: left;
+    padding: 7px 7px;
+
+
+}
+
+/* start achievements */
+
+.achievements {
+    min-height: 30%;
+    margin-top: 20px;
+}
+
+.achievements h3 {
+    color: #0b3d2e;
+    letter-spacing: 2px;
+    padding-bottom: 7px;
+    padding-left: 7px;
+
+
+}
+
+.achievement-list li {
+    list-style-position: inside;
+    color: #111;
+    text-align: left;
+    padding: 7px 7px;
+
+
+}

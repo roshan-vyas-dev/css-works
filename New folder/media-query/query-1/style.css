@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(155, 14, 14);
+    color: #fff;
+}
+h3{
+    display: none;
+}
+
+
+@media(max-width:500px){
+    h1{
+       display: none;
+    }
+    h3{
+        display: block;
+        color: blueviolet;
+    }
+
+}

@@ -1,0 +1,22 @@
+ .text-rose{
+    background-color: rgba(255, 0, 255, 0.519);
+    color: greenyellow;
+    text-align: center;
+    
+ }
+ .text-transparent{
+    background-color: rgba(19, 32, 4, 0.375);
+    color: crimson;
+ }
+ .text-darkrose{
+    background-color: rgb(235, 64, 121);
+    color: hsl(100, 100%, 50%);
+
+ }
+ .text-blue{
+    background-color: rgb(136, 180, 195);
+    color: crimson;
+ }
+.welcome{
+    background-color: rgb(136, 180, 195);
+}
